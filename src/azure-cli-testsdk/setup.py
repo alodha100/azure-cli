@@ -33,7 +33,7 @@ DEPENDENCIES = [
     'azure-cli',
     'jmespath',
     'mock',
-    'vcrpy==1.10.3'
+    'vcrpy==8.2.1'
 ]
 
 with open('README.rst', 'r', encoding='utf-8') as f:
