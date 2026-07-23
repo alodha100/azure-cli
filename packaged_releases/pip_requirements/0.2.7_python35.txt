@@ -81,7 +81,7 @@ oauthlib==2.0.2
 packaging==16.8
 paramiko==2.1.2
 prompt-toolkit==1.0.14
-pyasn1==0.2.3
+pyasn1==0.6.4
 pycparser==2.17
 pydocumentdb==2.1.0
 Pygments==2.2.0
